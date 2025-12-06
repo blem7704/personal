@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+}
+
+/* NAVBAR */
+#navbar {
+  background-color: #333;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 15px;
+  display: flex;
+  gap: 20px;
+  z-index: 1000;
+}
+
+#navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+#navbar a:hover {
+  color: gold;
+}
+
+/* WELCOME SECTION */
+#welcome-section {
+  height: 100vh;
+  background: url("https://www.shutterstock.com/image-photo/shoot-date-march-04-2021-600nw-1929081746.jpg")
+    no-repeat center center/cover;
+  padding-top: 150px;
+  text-align: center;
+  color: black;
+}
+
+#welcome-section h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+/* PROJECTS SECTION */
+#projects {
+  padding: 80px 20px;
+  background-color: #fff;
+}
+
+#projects h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+/* PROJECT TILE (IMPORTANT FOR freeCodeCamp) */
+.project-tile {
+  background: #e3e3e3;
+  padding: 20px;
+  width: 80%;
+  max-width: 500px;
+  margin: 0 auto 30px auto;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.project-tile a {
+  display: inline-block;
+  margin-top: 10px;
+  color: blue;
+}
+
+/* LANDMARK SECTION */
+.landmark {
+  background: #e0e0e0;
+  padding: 20px;
+  width: 80%;
+  max-width: 500px;
+  margin: 0 auto;
+  border-radius: 8px;
+  text-align: center;
+}
+.contact {
+    background: #e0e0e0;
+    padding: 20px;
+    width: 80%;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 8px;
+    text-align: center;
+}
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+}
+
+/* MEDIA QUERY (required by FCC) */
+@media (max-width: 600px) {
+  #navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #welcome-section h1 {
+    font-size: 32px;
+  }
+}
